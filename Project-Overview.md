@@ -33,7 +33,7 @@ Yocto repository will be hosted at [TBD]
 Linux Tegra partition application code will be hosted at [TBD]
 
 # Schedule Page
-[Link for schedule page goes here]
+(https://github.com/cu-ecen-aeld/final-project-ECleverito/wiki/Schedule)
 
 
 

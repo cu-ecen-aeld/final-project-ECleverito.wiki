@@ -3,6 +3,8 @@ With the exciting plethora of powerful SoC options currently available on the ma
 
 My project will demonstrate such a system on an Nvidia Jetson Nano, which will run Jailhouse, a hypervisor developed by Siemens. A single core will be partitioned to run FreeRTOS, and will be used to control a smart LED array. The remaining cores will run a Linux Tegra image built with Yocto, and will make use of the Nano's GPU to perform natural language processing to allow a user to vocally specify a color for the LEDs. The color will be relayed to the RTOS through shared memory between the partitions.
 
+![HW diagram](https://user-images.githubusercontent.com/16659086/200247510-6b8834ae-6f00-49b3-a46c-e68eafca1b71.png)
+
 # Target Build System
 The Linux Tegra image will be built using Yocto
 

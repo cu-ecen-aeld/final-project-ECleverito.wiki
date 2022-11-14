@@ -34,7 +34,7 @@ FreeRTOS
 * GPU APIs and application-programming
 
 # Source Code Organization
-Yocto repository will be hosted at [TBD]
+Yocto repository will be hosted at https://github.com/ECleverito/AESD-final-project-yocto
 Linux Tegra partition application code will be hosted at [TBD]
 
 # Schedule Page

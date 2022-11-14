@@ -14,6 +14,9 @@ Nvidia Jetson Nano (https://developer.ridgerun.com/wiki/index.php/Yocto_Support_
 I have obtained a Jetson Nano dev kit
 
 # Open Source Projects Used
+Meta-Tegra (Yocto BSP Layer for NVIDIA Jetson Modules)
+(https://github.com/OE4T/meta-tegra/tree/kirkstone)
+
 Jailhouse Hypervisor
 (https://github.com/siemens/jailhouse)
 

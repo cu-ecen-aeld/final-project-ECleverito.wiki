@@ -17,20 +17,15 @@ NVIDIA Jetson TX2
 I have obtained a Jetson TX2 dev kit
 
 # Open Source Projects Used
-[Tegra Demo distro for running Docker and NVIDIA-approved containers. Dunfell r32.6.1 branch.]
-(https://github.com/OE4T/tegra-demo-distro/tree/dunfell-l4t-r32.6.1)
+[Tegra Demo distro for running Docker and NVIDIA-approved containers. Dunfell r32.6.1 branch.](https://github.com/OE4T/tegra-demo-distro/tree/dunfell-l4t-r32.6.1)
 
-[NVIDIA Jetson ASR Container Library by Dustin Franklin]
-(https://github.com/dusty-nv/jetson-voice)
+[NVIDIA Jetson ASR Container Library by Dustin Franklin](https://github.com/dusty-nv/jetson-voice)
 
-[Jailhouse Hypervisor (Removed from scope)]
-(https://github.com/siemens/jailhouse)
+[Jailhouse Hypervisor (Removed from scope)](https://github.com/siemens/jailhouse)
 
-[Picovoice Edge Voice AI Platform (Removed from scope)]
-(https://github.com/Picovoice)
+[Picovoice Edge Voice AI Platform (Removed from scope)](https://github.com/Picovoice)
 
-[FreeRTOS (Removed from scope)]
-(https://github.com/FreeRTOS)
+[FreeRTOS (Removed from scope)](https://github.com/FreeRTOS)
 
 # Previously Discussed Content
 * Building Linux kernels with Yocto

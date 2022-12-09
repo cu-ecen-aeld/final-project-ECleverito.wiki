@@ -42,6 +42,7 @@ FreeRTOS (Removed from scope)
 
 # Source Code Organization
 [Previous Yocto project when attempting Jailhouse setup](https://github.com/ECleverito/AESD-final-project-yocto)
+
 [Fork of Tegra Demo distribution modified for running NVIDIA Jetson-Voice container r32.6.1](https://github.com/ECleverito/tegra-demo-distro)
 
 # Schedule Page

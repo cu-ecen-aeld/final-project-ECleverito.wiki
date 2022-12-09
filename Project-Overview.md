@@ -41,7 +41,8 @@ FreeRTOS (Removed from scope)
 * GPU APIs and application-programming
 
 # Source Code Organization
-Yocto repository will be hosted at (https://github.com/ECleverito/AESD-final-project-yocto)
+[Previous Yocto project when attempting Jailhouse setup](https://github.com/ECleverito/AESD-final-project-yocto)
+[Fork of Tegra Demo distribution modified for running NVIDIA Jetson-Voice container r32.6.1](https://github.com/ECleverito/tegra-demo-distro)
 
 # Schedule Page
 https://github.com/cu-ecen-aeld/final-project-ECleverito/wiki/Schedule

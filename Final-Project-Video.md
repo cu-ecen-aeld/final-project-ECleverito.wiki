@@ -3,7 +3,7 @@ This page provides an overview summary of Erich Clever's AESD Final Project, inc
 
 # Video Outline
 
-[Tegra Demo distribution attempt at running the Jetson-Voice container ](https://img.youtube.com/vi/aNsFWL6m7o4/default.jpg)(https://youtu.be/aNsFWL6m7o4)
+[![Tegra Demo distribution attempt at running the Jetson-Voice container](https://img.youtube.com/vi/aNsFWL6m7o4/default.jpg)](https://youtu.be/aNsFWL6m7o4)
 
 This video demonstrates the setup of the Natural Language Processor on the Jetson TX2. NVIDIA developers have produced various docker containers for their platforms and I am attempting to run one on the Tegra Demo distribution provided by the maintainers of the meta-tegra Yocto BSP layer.
 
